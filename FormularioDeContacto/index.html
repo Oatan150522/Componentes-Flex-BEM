@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulario de contacto</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <section class="contact">
+        <h2 class="contact__title">Contacto</h2>
+        <p class="contact__subtitle">Envíanos tu mensaje y te responderemos pronto.</p>
+
+        <form class="contact__form" action="#" method="post" novalidate>
+        <div class="contact__row">
+            <div class="contact__field">
+            <label class="contact__label" for="name">Nombre</label>
+            <input class="contact__input" type="text" id="name" name="name" placeholder="Tu nombre" required />
+            </div>
+
+            <div class="contact__field">
+            <label class="contact__label" for="email">Email</label>
+            <input class="contact__input" type="email" id="email" name="email" placeholder="tunombre@correo.com" required />
+            </div>
+        </div>
+
+        <div class="contact__row">
+            <div class="contact__field contact__field--full">
+            <label class="contact__label" for="subject">Asunto</label>
+            <input class="contact__input" type="text" id="subject" name="subject" placeholder="Tema del mensaje" required />
+            </div>
+        </div>
+
+        <div class="contact__row">
+            <div class="contact__field contact__field--full">
+            <label class="contact__label" for="message">Mensaje</label>
+            <textarea class="contact__textarea" id="message" name="message" rows="6" placeholder="Escribe tu mensaje..." required></textarea>
+            </div>
+        </div>
+
+        <div class="contact__row contact__row--actions">
+            <button class="contact__button" type="submit">Enviar</button>
+            <p class="contact__note">Al enviar aceptas nuestra política de privacidad.</p>
+        </div>
+        </form>
+    </section>
+
+</body>
+</html>

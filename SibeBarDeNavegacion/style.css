@@ -1,0 +1,111 @@
+/* Reset mínimo */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+/* ===== Bloque: barra (sidebar) ===== */
+.barra {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 240px;
+    background: #0b1220;
+    color: #e5e7eb;
+    border-right: 1px solid #1f2937;
+    display: flex;            
+    flex-direction: column;
+    padding: 16px;            
+}
+
+
+.barra__marca {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;      
+}
+.barra__logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: #111827;
+    border: 1px solid #273247;
+    margin-right: 8px;        
+}
+.barra__nombre {
+    font-weight: 700;
+}
+
+/* Navegación */
+.barra__nav {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Enlaces */
+.barra__enlace {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #cbd5e1;
+    padding: 10px 10px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    margin-bottom: 6px;       
+}
+
+.barra__enlace:last-child { 
+    margin-bottom: 0; 
+}
+
+.barra__enlace:hover {
+    background: #0e1526;
+    border-color: #273247;
+    color: #e5e7eb;
+}
+
+.barra__enlace--activo {
+    background: #111b31;
+    border-color: #334155;
+    color: #fff;
+}
+
+
+.barra__icono {
+    width: 22px;
+    text-align: center;
+    margin-right: 10px;       
+}
+.barra__texto {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Pie (enlaces al fondo) */
+.barra__pie {
+    margin-top: auto;         
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid #1f2937;
+}
+
+/* ===== Contenido principal ===== */
+.contenido {
+    margin-left: 240px;       
+    padding: 20px;
+}
+.contenido__encabezado { margin: 0 0 8px 0; }
+.contenido__titulo { margin: 0; font-size: 1.6rem; }
+.contenido__texto { max-width: 720px; }
+

@@ -1,0 +1,152 @@
+:root{
+  --c-bg: #f8fafc;
+  --c-card: #ffffff;
+  --c-fg: #0f172a;
+  --c-sub: #475569;
+  --c-border: #e2e8f0;
+  --c-primary: #2563eb;
+  --c-primary-weak: #dbeafe;
+  --c-shadow: 0 6px 24px rgba(15, 23, 42, .06);
+  --space-xxs: 6px;
+  --space-xs: 10px;
+  --space-sm: 12px;
+  --space-md: 16px;
+}
+
+* { box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--c-bg);
+  color: var(--c-fg);
+  padding: 24px;
+}
+
+/* ===== Block: contact ===== */
+.contact{
+  max-width: 840px;
+  margin: 0 auto;
+  background: var(--c-card);
+  border: 1px solid var(--c-border);
+  border-radius: 16px;
+  box-shadow: var(--c-shadow);
+  padding: 20px;
+}
+
+.contact__title{
+  margin: 0 0 var(--space-xxs) 0;
+  font-size: clamp(1.4rem, 2.6vw, 1.8rem);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+.contact__subtitle{
+  margin: 0 0 var(--space-md) 0;
+  color: var(--c-sub);
+  font-size: 1rem;
+}
+
+/* ===== Formulario con Flex (sin gap) ===== */
+.contact__form{
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fila flexible */
+.contact__row{
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-md); /* separación entre filas */
+}
+
+/* Campo */
+.contact__field{
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 260px; /* crece, encoge, base */
+    min-width: 220px;
+    /* separación horizontal entre campos de la misma fila */
+    margin-right: var(--space-sm);
+}
+
+/* El último campo de cada fila sin margen derecho */
+.contact__row > .contact__field:last-child{
+    margin-right: 0;
+}
+
+/* Campo que ocupa toda la fila */
+.contact__field--full{
+    flex-basis: 100%;
+    min-width: 100%;
+    margin-right: 0;
+}
+
+/* Etiquetas e inputs */
+.contact__label{
+    font-size: 0.95rem;
+    color: var(--c-fg);
+    font-weight: 600;
+    margin-bottom: var(--space-xxs); /* separación vertical sin gap */
+}
+
+.contact__input,
+.contact__textarea{
+    width: 100%;
+    border: 1px solid var(--c-border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 1rem;
+    color: var(--c-fg);
+    background: #fff;
+    outline: none;
+}
+
+/* Focus y validación nativa */
+.contact__input:focus,
+.contact__textarea:focus{
+    border-color: var(--c-primary);
+    box-shadow: 0 0 0 3px var(--c-primary-weak);
+}
+
+.contact__input:required:user-invalid,
+.contact__textarea:required:user-invalid{
+    border-color: #dc2626;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, .15);
+}
+
+/* Textarea */
+.contact__textarea{
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* Acciones */
+.contact__row--actions{
+    align-items: center;
+}
+
+.contact__button{
+    background: var(--c-primary);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-right: var(--space-sm); /* separación manual sin gap */
+}
+
+.contact__note{
+    margin: 0;
+    color: var(--c-sub);
+    font-size: 0.9rem;
+}
+
+/* Responsivo simple: más compresión en móviles */
+@media (max-width: 599px){
+    .contact{ padding: 16px; }
+    .contact__field{ min-width: 100%; margin-right: 0; }
+    .contact__row--actions{ flex-direction: column; align-items: flex-start; }
+    .contact__button{ margin-right: 0; margin-bottom: var(--space-xs); }
+}

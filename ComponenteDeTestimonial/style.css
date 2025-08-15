@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.testimonial {
+    max-width: 300px;
+    margin: auto;
+}
+
+.testimonial__card {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.testimonial__avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.testimonial__name {
+    margin: 5px 0;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.testimonial__role {
+    margin: 0;
+    color: gray;
+    font-size: 0.9em;
+}
+
+.testimonial__quote {
+    margin-top: 10px;
+    font-style: italic;
+    color: #333;
+}

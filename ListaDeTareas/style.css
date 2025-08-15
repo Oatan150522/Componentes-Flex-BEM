@@ -1,0 +1,93 @@
+/* Reset mínimo */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f8fafc; color: #0f172a; padding: 20px; }
+
+/* ===== Bloque: lista ===== */
+.lista {
+    max-width: 560px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.lista__titulo {
+    margin: 0 0 12px 0;
+    font-size: 1.4rem;
+}
+
+/* Formulario (Flex sin gap) */
+.lista__formulario {
+    display: flex;
+    align-items: stretch;
+    margin: 0 0 14px 0;
+}
+
+.lista__entrada {
+    flex: 1 1 auto;
+    min-width: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 1rem;
+    outline: none;
+    margin-right: 8px; /* espacio sin gap */
+}
+
+.lista__entrada:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.lista__boton {
+    border: none;
+    background: #2563eb;
+    color: #fff;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Items */
+.lista__items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista__item {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #fff;
+    padding: 10px;
+    margin-bottom: 10px; /* separación sin gap */
+}
+
+.lista__item:last-child { margin-bottom: 0; }
+
+/* Línea de tarea (Flex sin gap) */
+.lista__tarea {
+    display: flex;
+    align-items: center;
+}
+
+.lista__check {
+    width: 18px;
+    height: 18px;
+    margin: 0 10px 0 2px; /* espacio sin gap */
+    accent-color: #16a34a;
+}
+
+.lista__texto {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Responsive mínimo */
+@media (max-width: 420px) {
+    .lista { padding: 14px; }
+    .lista__entrada { margin-right: 6px; }
+}

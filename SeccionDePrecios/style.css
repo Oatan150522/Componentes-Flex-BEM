@@ -1,0 +1,79 @@
+/* Reset mínimo */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f6f7fb; color: #0f172a; padding: 20px; }
+
+/* Bloque: precios */
+.precios { max-width: 1000px; margin: 0 auto; }
+.precios__titulo { margin: 0 0 12px 0; text-align: center; font-size: 1.6rem; }
+
+/* Contenedor con Flex (sin gap) */
+.precios__filas {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -8px;              /* canal manual */
+}
+
+/* Tarjeta */
+.precios__tarjeta {
+    width: 100%;
+    padding: 8px;              /* compensa canal */
+}
+@media (min-width: 720px) {
+    .precios__tarjeta { width: 33.3333%; }
+}
+
+.precios__tarjeta > * { margin: 0; }
+
+.precios__tarjeta {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 16px;
+    height: 100%;
+}
+
+.precios__plan { 
+    font-size: 1.05rem; 
+    margin-bottom: 6px; 
+}
+.precios__monto { 
+    font-size: 1.8rem; 
+    font-weight: 800; 
+    margin-bottom: 10px; 
+}
+.precios__periodo { 
+    color: #64748b; 
+    font-size: 0.95rem; 
+}
+
+/* Lista simple ( */
+.precios__lista { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0 0 12px 0; 
+}
+.precios__item { 
+    padding: 6px 0; 
+    border-top: 
+    1px solid #f0f2f5;
+}
+.precios__item:first-child { border-top: none; }
+
+/* Botón */
+.precios__boton {
+    display: inline-block;
+    text-decoration: none;
+    background: #f1f5f9;
+    color: #0f172a;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-weight: 700;
+}
+
+/* Modificadores */
+.precios__tarjeta--destacada { border-color: #c7d2fe; }
+.precios__boton--primario { background: #2563eb; border-color: #2563eb; color: #fff; }
+
+/* Nota */
+.precios__nota { text-align: center; color: #64748b; font-size: 0.92rem; margin: 12px 0 0 0; }

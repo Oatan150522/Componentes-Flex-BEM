@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tarjeta de producto</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <article class="producto">
+        <a class="producto__imagen-enlace" href="#">
+            <figure class="producto__figura">
+                <img class="producto__imagen" src="https://picsum.photos/id/1062/800/800" alt="Zapatillas Modelo X">
+            </figure>
+        </a>
+
+        <div class="producto__contenido">
+        <h3 class="producto__titulo">Zapatillas Modelo X</h3>
+
+        <div class="producto__meta">
+            <div class="producto__precio">
+                <span class="producto__monto">$79.90</span>
+                <span class="producto__moneda">USD</span>
+            </div>
+
+            <div class="producto__rating" aria-label="4.5 de 5">
+                <span class="producto__estrella">★</span>
+                <span class="producto__estrella">★</span>
+                <span class="producto__estrella">★</span>
+                <span class="producto__estrella">★</span>
+                <span class="producto__estrella producto__estrella--muted">★</span>
+                <span class="producto__puntuacion">(4.5)</span>
+            </div>
+        </div>
+
+        <p class="producto__descripcion">
+            Ligeras, resistentes y cómodas para uso diario.
+        </p>
+
+        <div class="producto__acciones">
+            <button class="producto__boton producto__boton--primario" type="button">Agregar</button>
+            <a class="producto__boton" href="#" aria-label="Ver detalles">Detalles</a>
+            </div>
+        </div>
+
+        <!-- Etiqueta opcional -->
+        <div class="producto__etiqueta">Nuevo</div>
+    </article>
+
+</body>
+</html>

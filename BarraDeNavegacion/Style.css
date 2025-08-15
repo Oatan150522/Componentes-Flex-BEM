@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== nav-bar ===== */
+.nav-bar {
+    display: flex;
+    justify-content: space-between; /* logo izq, menú der */
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+/* ===== logo ===== */
+.nav-bar__logo {
+    color: white;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+
+/* ===== menú ===== */
+.nav-bar__menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== item ===== */
+.nav-bar__item {
+    margin-left: 20px;
+}
+
+/* ===== link ===== */
+.nav-bar__link {
+    color: white;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.nav-bar__link:hover {
+    text-decoration: underline;
+}

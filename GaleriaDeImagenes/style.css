@@ -1,0 +1,123 @@
+:root{
+    --fondo: #f8fafc;
+    --texto: #0f172a;
+    --texto-sec: #475569;
+    --tarjeta: #ffffff;
+    --borde: #e2e8f0;
+    --sombra: 0 6px 24px rgba(15,23,42,.06);
+}
+
+* { box-sizing: border-box; }
+
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    background: var(--fondo);
+    color: var(--texto);
+    padding: 24px;
+}
+
+/* ===== Bloque: galeria ===== */
+.galeria{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.galeria__titulo{
+    margin: 0 0 4px 0;
+    font-size: clamp(1.4rem, 2.6vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: -0.015em;
+}
+
+.galeria__subtitulo{
+    margin: 0 0 16px 0;
+    color: var(--texto-sec);
+}
+
+/* Lista flexible sin gap ni grid */
+.galeria__lista{
+    display: flex;
+    flex-wrap: wrap;
+    margin: -6px; /* “canal” manual con márgenes negativos */
+}
+
+/* Ítem con separación por padding (no gap) */
+.galeria__item{
+    width: 100%;
+    padding: 6px;
+}
+
+@media (min-width: 520px){
+    .galeria__item{ width: 50%; }
+}
+@media (min-width: 900px){
+    .galeria__item{ width: 33.3333%; }
+}
+
+/* Enlace y figura */
+.galeria__enlace{
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.galeria__figura{
+    margin: 0;
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    position: relative;
+
+    height: 0;
+    padding-bottom: 75%;
+}
+
+/* Imagen */
+.galeria__imagen{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Leyenda con overlay */
+.galeria__leyenda{
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    margin: 0;
+    background: rgba(0,0,0,.5);
+    color: #fff;
+    padding: 6px 8px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    opacity: 0;
+    transition: opacity .2s ease;
+}
+
+.galeria__figura::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,0));
+    opacity: 0;
+    transition: opacity .2s ease;
+}
+
+/* Estados hover/focus accesibles */
+.galeria__enlace:hover .galeria__figura::after,
+.galeria__enlace:focus .galeria__figura::after{
+opacity: 1;
+}
+.galeria__enlace:hover .galeria__leyenda,
+.galeria__enlace:focus .galeria__leyenda{
+opacity: 1;
+}
+.galeria__enlace:focus{
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}

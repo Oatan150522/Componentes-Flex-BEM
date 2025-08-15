@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lista de tareas </title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <section class="lista">
+        <h1 class="lista__titulo">Tareas</h1>
+
+        <form class="lista__formulario" action="#" method="post">
+        <input class="lista__entrada" type="text" name="tarea" placeholder="Nueva tarea..." required />
+        <button class="lista__boton" type="submit">Agregar</button>
+        </form>
+
+        <ul class="lista__items">
+            <li class="lista__item">
+                <label class="lista__tarea">
+                <input class="lista__check" type="checkbox" />
+                <span class="lista__texto">Revisar correos</span>
+                </label>
+            </li>
+            <li class="lista__item">
+                <label class="lista__tarea">
+                <input class="lista__check" type="checkbox" />
+                <span class="lista__texto">Comprar café</span>
+                </label>
+            </li>
+            <li class="lista__item">
+                <label class="lista__tarea">
+                <input class="lista__check" type="checkbox" />
+                <span class="lista__texto">Llamar a Juan</span>
+                </label>
+            </li>
+        </ul>
+    </section>
+
+</body>
+</html>
